@@ -32,6 +32,3 @@ A SQL Server database project designed to monitor employees, devices, login acti
 - Microsoft SQL Server
 - SQL Server Management Studio (SSMS)
 - SQL
-
-## Project Type
-Individual Academic Bonus Project – Database Systems
